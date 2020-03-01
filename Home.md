@@ -1,1 +1,1 @@
-Welcome to the witchcrafdt wiki!!ssddddaadddss
+Welcome to the witchcraft wiki!!
